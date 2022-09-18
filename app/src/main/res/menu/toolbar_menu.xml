@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_home"
+        android:icon="@drawable/anasayfa"
+        android:title="home"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_ilanlar"
+        android:title="İlanlar"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_oturum"
+        android:icon="@drawable/account"
+        android:title="Oturum Aç"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_evKayit"
+        android:title="Ev Kaydı Oluştur"
+        android:visible="false" />
+    <item
+        android:id="@+id/action_cikis"
+        android:title="Çıkış Yap"
+        android:visible="false" />
+</menu>

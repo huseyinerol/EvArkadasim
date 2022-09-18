@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.evarkadas">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/yeni_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/yeni_icon_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".evKayitActivity"></activity>
+        <activity android:name=".kayitActivity" />
+        <activity android:name=".ilanDetayActivity" />
+        <activity android:name=".ilanlarActivity" />
+        <activity android:name=".loginActivity" />
+        <activity android:name=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
